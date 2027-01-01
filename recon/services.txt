@@ -1,0 +1,14 @@
+# Nmap 7.991 scan initiated Fri Jan  1 16:22:49 2027 as: /usr/lib/nmap/nmap --privileged -sC -sV -p445 -Pn --script smb-os-discovery,smb-enum-shares,smb2-security-mode -oN /mnt/c/Users/uznbc/AppData/Local/Temp/claude/s/840590893003/scratchpad/dancing/services.txt 10.129.143.232
+Nmap scan report for 10.129.143.232
+Host is up (0.19s latency).
+
+PORT    STATE SERVICE       VERSION
+445/tcp open  microsoft-ds?
+
+Host script results:
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled but not required
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Jan  1 16:23:19 2027 -- 1 IP address (1 host up) scanned in 30.09 seconds

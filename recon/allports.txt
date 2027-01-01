@@ -1,0 +1,18 @@
+# Nmap 7.991 scan initiated Fri Jan  1 16:21:53 2027 as: /usr/lib/nmap/nmap --privileged -p- --min-rate 1500 -T4 -Pn -oN /mnt/c/Users/uznbc/AppData/Local/Temp/claude/s/840590893003/scratchpad/dancing/allports.txt 10.129.143.232
+Nmap scan report for 10.129.143.232
+Host is up (0.21s latency).
+Not shown: 65524 closed tcp ports (reset)
+PORT      STATE SERVICE
+135/tcp   open  msrpc
+139/tcp   open  netbios-ssn
+445/tcp   open  microsoft-ds
+5985/tcp  open  wsman
+47001/tcp open  winrm
+49664/tcp open  unknown
+49665/tcp open  unknown
+49666/tcp open  unknown
+49667/tcp open  unknown
+49668/tcp open  unknown
+49669/tcp open  unknown
+
+# Nmap done at Fri Jan  1 16:22:49 2027 -- 1 IP address (1 host up) scanned in 55.37 seconds

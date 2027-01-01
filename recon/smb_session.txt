@@ -1,0 +1,6 @@
+[*] guest session on \\10.129.143.232\WorkShares
+Amy.J\
+  Amy.J\worknotes.txt
+James.P\
+  James.P\flag.txt
+[+] flag: 5f61c10dffbc77a704d76016a22f1664
